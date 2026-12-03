@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "Crossy Road",
@@ -23,6 +24,9 @@
     },
     "web": {
       "output": "static"
+    },
+    "experiments": {
+      "baseUrl": "/Crossy-Road"
     },
     "plugins": [
       "expo-asset",
