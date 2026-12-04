@@ -1,3 +1,9 @@
+## Update by me / JacksonRogue
+
+This project originally worked using Expo. So I fixed it to work with GitHub Pages
+
+---
+
 <!-- Banner Image -->
 
 [![Expo](/.style/header.png)](https://crossyroad.expo.app/)
