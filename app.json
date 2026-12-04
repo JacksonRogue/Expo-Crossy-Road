@@ -23,7 +23,7 @@
       "versionCode": 1
     },
     "web": {
-      "output": "static"
+      "output": "single"
     },
     "experiments": {
       "baseUrl": "/Expo-Crossy-Road"
